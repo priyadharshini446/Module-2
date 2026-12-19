@@ -12,8 +12,20 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+```
+def result(a, b):
+    mod = a % b
+    print(mod)
 
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+result(num1, num2)
+```
 ## Output
-
+```
+Enter first number: 10
+Enter second number: 3
+1
+```
 ## Result
+Thus, the Python program defining a function result that accepts two values and calculates their modulo using the % operator has been successfully executed and verified.
